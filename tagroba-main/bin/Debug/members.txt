@@ -1,0 +1,2 @@
+pop,25,4555,Male,Yearly,80,65,160,koj,Public
+gf,45,542354,Male,Monthly,55,55,54,jmno,Public
